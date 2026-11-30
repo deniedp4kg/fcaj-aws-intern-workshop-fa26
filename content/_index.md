@@ -23,7 +23,7 @@ chapter: false
 
 &emsp; **Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 09/14/2026 to 12/14/2026
+&emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
 ![Avatar - Do Thuan Phat|220](/images/avatar.jpg)
 

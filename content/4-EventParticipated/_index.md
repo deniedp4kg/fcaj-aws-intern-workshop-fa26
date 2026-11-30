@@ -13,7 +13,7 @@ During the **First Cloud AI Journey (FCAJ)** internship, I attended **3 in-perso
 
 &emsp;**Organizer:** AWS Vietnam & AWS Study Group VN Community
 
-&emsp;**Date:** 09/29/2026
+&emsp;**Date:** 29/09/2026
 
 &emsp;**Location:** AWS Vietnam Office – 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 
@@ -30,7 +30,7 @@ During the **First Cloud AI Journey (FCAJ)** internship, I attended **3 in-perso
 
 &emsp;**Organizer:** AWS First Cloud AI Journey x Amazon – Hosted by Huynh Hoang Long
 
-&emsp;**Date & Time:** From 08:30, Friday, 10/02/2026
+&emsp;**Date & Time:** From 08:30, Friday, 02/10/2026
 
 &emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 
@@ -45,7 +45,7 @@ During the **First Cloud AI Journey (FCAJ)** internship, I attended **3 in-perso
 
 &emsp;**Organizer:** AWS First Cloud AI Journey & AWS Study Group VN Community
 
-&emsp;**Date & Time:** 08:30 – 12:00, Saturday, 11/14/2026
+&emsp;**Date & Time:** 08:30 – 12:00, Saturday, 14/11/2026
 
 &emsp;**Location:** AWS Vietnam Office – 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 

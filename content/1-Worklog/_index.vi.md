@@ -1,22 +1,22 @@
 ---
 title: "Nhật ký công việc"
-date: 2026-09-14
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Phần này tổng hợp nhật ký công việc (Worklog) xuyên suốt **12 tuần thực tập** (từ **14/09/2026** đến **04/12/2026**) trong chương trình **First Cloud AI Journey (FCAJ) – AWS Vietnam**.
+Phần này tổng hợp nhật ký công việc (Worklog) của tôi trong chương trình thực tập **First Cloud AI Journey (FCAJ) – AWS Vietnam**, kéo dài từ ngày **14/09/2026** đến ngày **14/12/2026** với mốc nộp báo cáo ngày **30/11/2026**.
 
 Trong dự án tốt nghiệp **SecureTable** (*Hệ thống quản lý nguyên liệu và gọi món bằng mã QR trên nền tảng AWS Serverless*, triển khai tại Region `ap-southeast-1`), tôi đảm nhận vai trò **Application Security (AppSec) Engineer & Project Lead (Thành viên 4)** trong nhóm 4 thành viên chuyên ngành An toàn thông tin. Nhật ký ghi lại quá trình học tập các dịch vụ nền tảng AWS dưới góc nhìn bảo mật, khảo sát bài toán thực tế, điều phối nhóm xây dựng Proposal & Workshop, thiết kế phân quyền (Guest Session Token & Cognito Staff RBAC), rà soát IAM Least Privilege trên 8 hàm Lambda – 18 bảng DynamoDB và thực hiện kiểm thử bảo mật đối chứng trước/sau với AWS WAF.
 
-**Phương pháp ghi nhận worklog:** Hằng ngày tôi lưu lại các đầu việc thực thi, cấu hình kỹ thuật đã kiểm chứng trên AWS Console/CLI, tài liệu tham chiếu chính thức và các vướng mắc phát sinh; cuối mỗi tuần đúc kết thành mục tiêu, bảng tiến độ từ Thứ Hai đến Thứ Sáu và các kết quả đầu ra cụ thể.
+**Phương pháp ghi nhận worklog:** Hằng ngày tôi lưu lại các đầu việc thực thi, cấu hình kỹ thuật đã kiểm chứng trên AWS Console/CLI, tài liệu tham chiếu chính thức và các vướng mắc phát sinh; cuối mỗi tuần đúc kết thành mục tiêu, bảng tiến độ theo ngày làm việc và các kết quả đầu ra cụ thể tính đến thời điểm nộp báo cáo (`30/11/2026`).
 
-**Lộ trình 12 tuần chia làm 3 giai đoạn chính:**
+**Lộ trình thực hiện chia làm 3 giai đoạn chính:**
 
 - **Giai đoạn 1 – Nền tảng AWS & Khảo sát thực tiễn (Tuần 1–5):** Thực hành chuỗi bài lab cốt lõi của FCAJ (quản trị tài khoản & chi phí, IAM, VPC, EC2, S3, CloudFront, RDS, DynamoDB, SNS/SQS, Lambda, API Gateway, Cognito, KMS, WAF) đồng thời thiết kế biểu mẫu khảo sát hộ kinh doanh ăn uống để xác định bài toán thực tế.
 - **Giai đoạn 2 – Định hình SecureTable, Lập Proposal & Tối ưu kiến trúc Serverless (Tuần 6–8):** Đánh giá mô hình tham khảo, chuyển hướng sang kiến trúc 100% Serverless (dự toán tham chiếu $7.60/tháng cho nhà hàng 10 bàn), cân bằng khối lượng công việc 4 thành viên, hoàn thiện bản đề xuất (*Proposal*) kèm sơ đồ kiến trúc và tinh gọn các dịch vụ bảo mật – sao lưu dữ liệu.
-- **Giai đoạn 3 – Gia cố Bảo mật, Giám sát, Kiểm thử E2E/WAF & Bàn giao Workshop (Tuần 9–12):** Xây dựng mô hình mối đe dọa STRIDE, kiểm soát phân quyền giữa luồng khách quét QR và 4 nhóm nhân viên Cognito (`RECEPTION`, `KITCHEN`, `INVENTORY`, `ADMIN`), rà soát IAM Execution Role cho 8 Lambda, bật Access Logging & CloudWatch Alarms, thực thi kiểm thử bảo mật Vòng 1 & Vòng 2 cùng AWS WAF và hoàn thiện bộ tài liệu Workshop – Demo.
+- **Giai đoạn 3 – Gia cố Bảo mật, Giám sát, Kiểm thử E2E/WAF & Bàn giao Báo cáo (Tuần 9–12):** Xây dựng mô hình mối đe dọa STRIDE, kiểm soát phân quyền giữa luồng khách quét QR và 4 nhóm nhân viên Cognito (`RECEPTION`, `KITCHEN`, `INVENTORY`, `ADMIN`), rà soát IAM Execution Role cho 8 Lambda, bật Access Logging & CloudWatch Alarms, thực thi kiểm thử bảo mật Vòng 1 & Vòng 2 cùng AWS WAF và hoàn tất đồng bộ mã nguồn, tài liệu Workshop – báo cáo thực tập đúng hạn `30/11/2026`.
 
 ### Danh mục Worklog từng tuần:
 
@@ -40,6 +40,6 @@ Trong dự án tốt nghiệp **SecureTable** (*Hệ thống quản lý nguyên 
 
 **Tuần 10:** [Kiểm chứng tự động hóa Báo cáo/PITR Export S3, xây dựng bộ script kiểm thử AppSec và biên soạn Workshop](1.10-week10/) *(16/11/2026 – 20/11/2026)*
 
-**Tuần 11:** [Gia cố CloudFront/API Logging, thiết lập CloudWatch Alarms, kiểm thử E2E & Vòng 1 (Trước WAF)](1.11-week11/) *(23/11/2026 – 27/11/2026)*
+**Tuần 11:** [Gia cố CloudFront/API Logging, kiểm thử bảo mật Trước/Sau AWS WAF, đối chiếu CloudTrail – Audit Dashboard và viết Blog](1.11-week11/) *(23/11/2026 – 27/11/2026)*
 
-**Tuần 12:** [Kiểm thử Vòng 2 với AWS WAF, đối chiếu CloudTrail & Audit Dashboard, hoàn thiện trang báo cáo Hugo và tổng duyệt Demo](1.12-week12/) *(30/11/2026 – 04/12/2026)*
+**Tuần 12:** [Đồng bộ kho mã nguồn cuối cùng, rà soát sơ đồ – tài liệu Workshop và hoàn thiện nộp báo cáo thực tập](1.12-week12/) *(30/11/2026)*

@@ -12,7 +12,7 @@ pre: " <b> 4.1. </b> "
 
 * **Event Name:** AWS Cloud & AI Day 2026 - HCMC Watch Party
 * **Organizer:** AWS Vietnam & AWS Study Group VN Community
-* **Date:** 09/29/2026
+* **Date:** 29/09/2026
 * **Location:** AWS Vietnam Office – 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 * **Role:** Attendee
 * **Community Recap Post:** [View Recap on AWS Study Group Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2292589671505992/)
@@ -48,7 +48,7 @@ pre: " <b> 4.1. </b> "
 
 ### 4. Key Takeaways & Application to My Internship
 
-* **Shaping a lean Serverless direction:** Insights on Serverless modernization and early cost awareness from `09/29/2026` directly influenced our team's later choice to build **SecureTable** on S3, CloudFront, API Gateway, Lambda, DynamoDB, and EventBridge Scheduler.
+* **Shaping a lean Serverless direction:** Insights on Serverless modernization and early cost awareness from `29/09/2026` directly influenced our team's later choice to build **SecureTable** on S3, CloudFront, API Gateway, Lambda, DynamoDB, and EventBridge Scheduler.
 * **AppSec priorities from day one:** Hearing Solutions Architects highlight common PoC permission mistakes reinforced my focus on isolating per-function IAM Execution Roles and locking S3 buckets behind CloudFront OAC.
 
 ---

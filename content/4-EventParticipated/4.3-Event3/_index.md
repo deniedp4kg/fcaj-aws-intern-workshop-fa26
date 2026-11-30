@@ -12,12 +12,12 @@ pre: " <b> 4.3. </b> "
 
 * **Event Name:** AWS Cloud Mastery
 * **Organizer:** AWS First Cloud AI Journey & AWS Study Group VN Community
-* **Date & Time:** 08:30 – 12:00, Saturday, 11/14/2026
+* **Date & Time:** 08:30 – 12:00, Saturday, 14/11/2026
 * **Location:** AWS Vietnam Office – 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 * **Role:** Attendee
 * **Community Recap Post:** [View Chau Bao's Recap on AWS Study Group Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2340764136688545/)
 
-![Students attending AWS Cloud Mastery at the AWS HCMC Office on 11/14/2026|700](/images/4-EventParticipated/event3-mastery-group.jpg)
+![Students attending AWS Cloud Mastery at the AWS HCMC Office on 14/11/2026|700](/images/4-EventParticipated/event3-mastery-group.jpg)
 
 ---
 
@@ -47,11 +47,11 @@ pre: " <b> 4.3. </b> "
 
 ### 4. Key Takeaways & Application to My Internship
 
-* **Pre-submission audit of SecureTable:** Right after **AWS Cloud Mastery** on `11/14/2026`, I worked with my teammates to cross-check alignment across our Proposal architecture diagram, our 10-part Workshop guide, and our live `ap-southeast-1` deployment—paying special attention to per-Lambda Inline Policies and S3 export permissions.
+* **Pre-submission audit of SecureTable:** Right after **AWS Cloud Mastery** on `14/11/2026`, I worked with my teammates to cross-check alignment across our Proposal architecture diagram, our 10-part Workshop guide, and our live `ap-southeast-1` deployment—paying special attention to per-Lambda Inline Policies and S3 export permissions.
 * **Clearer Cloud Security direction:** Mentor advice clarified the exact practical skills I want to keep sharpening as an Information Security student: least-privilege IAM design, Serverless API hardening, WAF rule tuning, and CloudWatch/CloudTrail log investigation.
 
 ---
 
 ### 5. Event Photos with the Team
 
-![Group check-in photo at AWS Cloud Mastery - 26th Floor Bitexco on 11/14/2026|700](/images/4-EventParticipated/event3-mastery-checkin.jpg)
+![Group check-in photo at AWS Cloud Mastery - 26th Floor Bitexco on 14/11/2026|700](/images/4-EventParticipated/event3-mastery-checkin.jpg)

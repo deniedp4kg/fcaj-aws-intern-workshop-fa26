@@ -13,7 +13,7 @@ pre: " <b> 4.2. </b> "
 * **Event Name:** Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam
 * **Keynote Speaker:** **Dr. Werner Vogels** – Vice President & Chief Technology Officer at Amazon
 * **Organizer:** AWS First Cloud AI Journey x Amazon – Hosted by **Huynh Hoang Long**
-* **Date & Time:** From 08:30, Friday, 10/02/2026
+* **Date & Time:** From 08:30, Friday, 02/10/2026
 * **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 * **Role:** Attendee
 * **Community Event Post:** [View Event Post on AWS Study Group Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2293508058080820/)
