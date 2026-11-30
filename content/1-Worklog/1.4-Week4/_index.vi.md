@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+date: 2026-10-05
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 4:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững các thành phần cốt lõi của kiến trúc Serverless trên AWS: AWS Lambda, Amazon API Gateway, AWS SAM và Amazon Cognito.
+- Thiết lập cơ chế xác thực người dùng bằng JWT qua Cognito User Pool và gắn Authorizer bảo vệ REST API.
+- Thu thập, tổng hợp phản hồi khảo sát từ các hộ kinh doanh gia đình và đối chiếu với tiêu chí chương trình để định hướng đề tài cho nhóm.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Thực hành lập trình hàm hướng sự kiện với AWS Lambda:<br>&emsp;+ Xây dựng hàm Lambda tự động xử lý ảnh ngay khi có đối tượng mới tải lên S3<br>&emsp;+ Thiết kế IAM Execution Role giới hạn quyền tối thiểu trên đúng tài nguyên S3 và bảng DynamoDB cần ghi | 05/10/2026 | 05/10/2026 | [000078 – Lambda xử lý ảnh S3](https://000078.awsfcaj.com/2-resize-image-function/)<br>[000078 – Lambda ghi vào DynamoDB](https://000078.awsfcaj.com/3-write-data-to-dynaomodb/)<br>[AWS Docs – IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
+| 3 | - Tổng hợp kết quả khảo sát từ các hộ kinh doanh ăn uống và cửa hàng nhỏ:<br>&emsp;+ Phân nhóm 3 vấn đề nổi cộm: ghi đơn thủ công dễ nhầm bàn, thất thoát nguyên liệu không rõ nguyên nhân và dùng chung mật khẩu giữa nhiều nhân viên<br>&emsp;+ Đánh giá mức độ sẵn sàng sử dụng phần mềm của người lớn tuổi để ưu tiên giao diện trực quan, thao tác tối giản | 06/10/2026 | 06/10/2026 | [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) |
+| 4 | - Họp nhóm đối chiếu các phương án đề tài với yêu cầu đầu ra của FCAJ:<br>&emsp;+ Lập bảng đánh giá giữa bài toán quản lý quán ăn/nguyên liệu và các ý tưởng quản lý thi công/bán lẻ khác<br>&emsp;+ Chốt hướng ưu tiên vào lĩnh vực vận hành ẩm thực (F&B) kết hợp các lớp bảo mật ứng dụng đúng chuyên ngành An toàn thông tin của 4 thành viên | 07/10/2026 | 07/10/2026 | [FCJ – Chương trình FCJ Workforce](https://cloudjourney.awsfcaj.com/8-fcjworkforce/)<br>[Serverless Applications Lens](https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/welcome.html) |
+| 5 | - Thực hành đóng gói và triển khai ứng dụng Serverless bằng AWS SAM:<br>&emsp;+ Khai báo đồng bộ API Gateway, hàm Lambda và bảng DynamoDB trong template SAM<br>&emsp;+ Kiểm thử luồng gọi API từ giao diện Frontend và theo dõi nhật ký thực thi trên CloudWatch Logs | 08/10/2026 | 08/10/2026 | [000066 – Serverless với Lambda, API Gateway & SAM](https://000066.awsfcaj.com/) |
+| 6 | - Thực hành xác thực người dùng với Amazon Cognito:<br>&emsp;+ Khởi tạo Cognito User Pool, thiết lập chính sách độ mạnh mật khẩu và App Client<br>&emsp;+ Tích hợp Cognito User Pool Authorizer lên API Gateway để kiểm tra chữ ký JWT trước khi chuyển tiếp yêu cầu vào Lambda | 09/10/2026 | 09/10/2026 | [000081 – Tạo Cognito User Pool](https://000081.awsfcaj.com/2-create-user-pool/)<br>[000081 – Bảo vệ API & Lambda](https://000081.awsfcaj.com/3-create-api-and-lambda-function/)<br>[000081 – Kiểm thử từ Frontend](https://000081.awsfcaj.com/4-test-front-end/)<br>[AWS Docs – Cognito Authorizer cho REST API](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
 
 ### Kết quả đạt được tuần 4:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Triển khai thành công các hàm AWS Lambda gắn IAM Execution Role tách biệt, kích hoạt tự động theo sự kiện S3 và thao tác dữ liệu trên DynamoDB.
+- Vận hành trọn vẹn ứng dụng mẫu bằng AWS SAM và bảo vệ các đường dẫn API bằng Cognito User Pool Authorizer (trả `401 Unauthorized` khi thiếu hoặc sai JWT token).
+- Đúc kết 3 insight thực tế từ khảo sát hộ kinh doanh ăn uống (sai sót gọi món giấy, hao hụt kho cuối ngày, thiếu kiểm soát truy cập theo vai trò), làm căn cứ thực tiễn để nhóm thống nhất theo đuổi đề tài quản lý nhà hàng an toàn trên AWS.

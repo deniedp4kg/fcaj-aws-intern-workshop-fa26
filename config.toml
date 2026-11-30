@@ -1,6 +1,7 @@
 baseURL = "https://deniedp4kg.github.io/fcaj-aws-intern-workshop-fa26/"
 relativeURLs = false
 canonifyURLs = false
+buildFuture = true
 defaultContentLanguage = "en"
 
 # Change the default theme to be use when building the site with Hugo
@@ -15,7 +16,7 @@ home = [ "HTML", "RSS", "JSON"]
   themeVariant = "workshop"
   # Git hub repo link
   editURL = ""
-  description = ""
+  description = "AWS First Cloud AI Journey - Internship Report & Worklog"
   author = "dothuanphat29042006@gmail.com"
   showVisitedLinks = true
   disableBreadcrumb = false
@@ -47,7 +48,7 @@ languageName = "Tiếng Việt"
 [[Languages.vi.menu.shortcuts]]
 name = "<i class='fab fa-aws'></i> AWS Study Group - Blog"
 identifier = "AWS Study Group"
-url = "http://awsstudygroup.com"
+url = "https://awsstudygroup.com"
 weight = 20
 
 [[Languages.vi.menu.shortcuts]]
