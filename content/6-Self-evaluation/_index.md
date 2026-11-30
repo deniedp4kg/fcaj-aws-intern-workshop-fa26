@@ -1,39 +1,38 @@
 ---
 title: "Self-Assessment"
-date: 2024-01-01
+date: 2026-11-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During my internship from **09/14/2026** to **12/14/2026** at **Amazon Web Services Vietnam Co., Ltd.** (**First Cloud AI Journey** program), I was able to bridge classroom Information Security concepts with hands-on AWS cloud engineering.
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+As part of our 4-member team building **SecureTable** (*a Serverless Restaurant Ingredient & QR Ordering Management System on AWS*), I was responsible for **Application Security (AppSec) & team coordination**. My main contributions included:
+- Designing the initial small-business survey, helping narrow our scope to a practical 10-table restaurant model, and rebalancing tasks across teammates to stay on track within an 8-week schedule.
+- Modeling threats with STRIDE and defining access boundaries between accountless Guest QR ordering (`Guest Session Token` bound to an open bill) and our 4 Amazon Cognito staff groups (`RECEPTION`, `KITCHEN`, `INVENTORY`, `ADMIN`).
+- Reviewing per-function IAM Execution Roles across 8 Lambda functions for least privilege, verifying CloudFront OAC, disabling edge caching on `/v1/*` APIs, setting up sanitized API Gateway Access Logging, and wiring CloudWatch Alarms to SNS.
+- Writing API authorization and E2E security test cases, running pre-WAF vs. post-WAF verification tests on CloudFront, and reviewing our shared Proposal and Workshop documentation.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+Based on my actual performance across the 12 weeks, here is my honest self-assessment:
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+| No. | Criteria | Description | Good | Fair | Average |
+| :---: | --- | --- | :---: | :---: | :---: |
+| 1 | **Technical Knowledge & Skills** | Applying Information Security fundamentals to IAM, Cognito, OAC, WAF, and API testing on AWS | ☐ | ✅ | ☐ |
+| 2 | **Learning Ability** | Self-studying AWS documentation and completing labs from VPC/EC2 fundamentals to Serverless services | ☐ | ✅ | ☐ |
+| 3 | **Proactiveness** | Proposing service simplifications to fit budget, writing API security tests, and monitoring account spend | ✅ | ☐ | ☐ |
+| 4 | **Sense of Responsibility** | Tracking team milestones, completing security testing, weekly worklogs, and document reviews on time | ✅ | ☐ | ☐ |
+| 5 | **Discipline** | Enforcing MFA, avoiding daily Root account usage, and cleaning up billable resources after test runs | ✅ | ☐ | ☐ |
+| 6 | **Openness to Feedback** | Incorporating feedback from mentors and teammates when refining inventory workflows and RBAC rules | ✅ | ☐ | ☐ |
+| 7 | **Communication** | Coordinating clearly with Backend, Frontend, and Cloud teammates on `401`/`403` contracts and documentation | ☐ | ✅ | ☐ |
+| 8 | **Teamwork** | Collaborating smoothly across our 4-person team and redistributing tasks when infrastructure work piled up | ✅ | ☐ | ☐ |
+| 9 | **Professional Conduct** | Respecting meeting schedules, FCAJ guidelines, and the knowledge-sharing culture of AWS Study Group | ✅ | ☐ | ☐ |
+| 10 | **Problem Solving** | Pinpointing root causes such as Cognito Authorizer not checking group claims by itself or missing S3 prefix permissions on DynamoDB exports | ☐ | ✅ | ☐ |
+| 11 | **Contribution to Project / Community** | Contributing to SecureTable's security posture, our shared Workshop guide, and technical posts for the study group | ✅ | ☐ | ☐ |
+| 12 | **Overall Performance** | Overall fulfillment of learning and project goals throughout the 3-month internship | ☐ | ✅ | ☐ |
 
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+### Areas for Improvement
 
-### Needs Improvement
-
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+- **Deeper cloud log analysis & incident response:** So far I have worked with CloudWatch Logs, API Access Logs, and CloudTrail Event History at demo scale; I want to build stronger query and investigation skills for high-volume production environments.
+- **Sharper early-stage effort estimation:** During the ideation weeks, we spent extra time exploring a larger multi-branch franchise concept before settling on a focused single-restaurant Serverless design; I aim to scope and cut complexity faster in future projects.
+- **Automating security configuration checks:** Several IAM policy, S3 bucket policy, and WAF checks were verified manually in the AWS Console; moving forward, I want to automate more policy checks directly inside CI workflows.
