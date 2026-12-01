@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # CLOUDWATCH LOGS BILL HIGHER THAN YOUR LAMBDA COMPUTE? WATCH OUT FOR THE DEFAULT NEVER EXPIRE
 
-> Posted in the AWS Study Group VN community: [View original post on Facebook](https://www.facebook.com/photo/?fbid=1881850276335941&set=gm.2353571818741110&idorvanity=660548818043427) · Author: **Đỗ Thuận Phát**
+> Posted in the AWS Study Group VN community: [View original post on Facebook](https://www.facebook.com/photo/?fbid=1881850276335941&set=gm.2353571818741110&idorvanity=660548818043427) · Author: **Do Thuan Phat**
 
 ![Preventing runaway CloudWatch Logs bills from Never expire|850](/images/3-BlogsPosted/blog2-cloudwatch-logs.png)
 
@@ -73,7 +73,7 @@ Suppose a workload generates **100 GB of logs/month** in Singapore (`ap-southeas
 For long-term archival, **S3 Standard** in Singapore is `$0.025/GB-month`—and drops dramatically further once transitioned to **S3 Glacier**.
 
 **Hidden costs to avoid:**
-- Running **CloudWatch Logs Insights** queries across wide time ranges (e.g., scanning 30 days across数百 GB), since queries bill per GB scanned.
+- Running **CloudWatch Logs Insights** queries across wide time ranges (e.g., scanning 30 days across hundreds of GB), since queries bill per GB scanned.
 - Leaving verbose API Gateway Execution/Access Logging or VPC Flow Logs enabled in `dev` after troubleshooting.
 
 ---

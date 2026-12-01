@@ -9,7 +9,7 @@ chapter: false
 
 ### Student Information:
 
-&emsp; **Full Name:** Đỗ Thuận Phát
+&emsp; **Full Name:** Do Thuan Phat
 
 &emsp; **Phone Number:** 0888028331
 
