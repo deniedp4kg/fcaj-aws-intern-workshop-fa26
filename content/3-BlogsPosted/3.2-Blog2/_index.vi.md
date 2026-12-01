@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # HÓA ĐƠN CLOUDWATCH LOGS CAO HƠN CẢ TIỀN CHẠY LAMBDA? COI CHỪNG MẶC ĐỊNH NEVER EXPIRE
 
-> Bài viết chia sẻ trên cộng đồng [AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(link bài đăng trực tiếp đang chờ Admin duyệt)* · Tác giả: **Đỗ Thuận Phát**
+> Bài viết đã đăng trên cộng đồng AWS Study Group VN: [Xem bài đăng gốc trên Facebook](https://www.facebook.com/photo/?fbid=1881850276335941&set=gm.2353571818741110&idorvanity=660548818043427) · Tác giả: **Đỗ Thuận Phát**
 
 ![Chặn hóa đơn CloudWatch Logs phình to vì Never expire|850](/images/3-BlogsPosted/blog2-cloudwatch-logs.png)
 

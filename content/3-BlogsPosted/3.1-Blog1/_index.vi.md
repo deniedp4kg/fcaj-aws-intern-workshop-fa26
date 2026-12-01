@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # VẪN DÁN MẬT KHẨU DATABASE VÀO ENVIRONMENT VARIABLES CỦA LAMBDA? ĐÂY LÀ CÁCH SỬA ĐÚNG
 
-> Bài viết chia sẻ trên cộng đồng [AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(link bài đăng trực tiếp đang chờ Admin duyệt)* · Tác giả: **Đỗ Thuận Phát**
+> Bài viết đã đăng trên cộng đồng AWS Study Group VN: [Xem bài đăng gốc trên Facebook](https://www.facebook.com/photo?fbid=1881852033002432&set=gm.2353573508740941&idorvanity=660548818043427) · Tác giả: **Đỗ Thuận Phát**
 
 ![Bỏ mật khẩu khỏi Environment Variables của Lambda|850](/images/3-BlogsPosted/blog1-lambda-secrets.png)
 

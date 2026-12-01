@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # STILL PASTING DATABASE PASSWORDS INTO LAMBDA ENVIRONMENT VARIABLES? HERE IS THE RIGHT FIX
 
-> Shared in the [AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) community *(direct post permalink pending admin approval)* · Author: **Đỗ Thuận Phát**
+> Posted in the AWS Study Group VN community: [View original post on Facebook](https://www.facebook.com/photo?fbid=1881852033002432&set=gm.2353573508740941&idorvanity=660548818043427) · Author: **Đỗ Thuận Phát**
 
 ![Removing secrets from Lambda Environment Variables|850](/images/3-BlogsPosted/blog1-lambda-secrets.png)
 

@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # CLOUDWATCH LOGS BILL HIGHER THAN YOUR LAMBDA COMPUTE? WATCH OUT FOR THE DEFAULT NEVER EXPIRE
 
-> Shared in the [AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) community *(direct post permalink pending admin approval)* · Author: **Đỗ Thuận Phát**
+> Posted in the AWS Study Group VN community: [View original post on Facebook](https://www.facebook.com/photo/?fbid=1881850276335941&set=gm.2353571818741110&idorvanity=660548818043427) · Author: **Đỗ Thuận Phát**
 
 ![Preventing runaway CloudWatch Logs bills from Never expire|850](/images/3-BlogsPosted/blog2-cloudwatch-logs.png)
 

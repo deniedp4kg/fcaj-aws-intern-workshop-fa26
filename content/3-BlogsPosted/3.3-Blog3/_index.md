@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # OPENING A PUBLIC S3 BUCKET TO SERVE WEB IMAGES? HERE IS WHY YOU SHOULD STOP
 
-> Shared in the [AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) community *(direct post permalink pending admin approval)* · Author: **Đỗ Thuận Phát**
+> Posted in the AWS Study Group VN community: [View original post on Facebook](https://www.facebook.com/photo/?fbid=1881847436336225&set=gm.2353568312074794&idorvanity=660548818043427) · Author: **Đỗ Thuận Phát**
 
 ![Serving private S3 images via CloudFront + OAC|850](/images/3-BlogsPosted/blog3-cloudfront-oac.png)
 

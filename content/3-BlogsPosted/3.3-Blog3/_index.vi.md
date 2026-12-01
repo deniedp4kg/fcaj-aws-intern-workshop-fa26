@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # MỞ PUBLIC S3 BUCKET ĐỂ HIỂN THỊ ẢNH TRÊN WEB? ĐÂY LÀ LÝ DO BẠN NÊN DỪNG LẠI
 
-> Bài viết chia sẻ trên cộng đồng [AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj) *(link bài đăng trực tiếp đang chờ Admin duyệt)* · Tác giả: **Đỗ Thuận Phát**
+> Bài viết đã đăng trên cộng đồng AWS Study Group VN: [Xem bài đăng gốc trên Facebook](https://www.facebook.com/photo/?fbid=1881847436336225&set=gm.2353568312074794&idorvanity=660548818043427) · Tác giả: **Đỗ Thuận Phát**
 
 ![Phục vụ ảnh từ S3 private qua CloudFront + OAC|850](/images/3-BlogsPosted/blog3-cloudfront-oac.png)
 
